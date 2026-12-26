@@ -1,9 +1,9 @@
 {
   "name": "ONE PIECE",
   "anilistId": 21,
-  "totalQuotes": 262,
+  "totalQuotes": 263,
   "totalCharacters": 49,
-  "lastUpdated": "2026-12-26T10:46:31.983Z",
+  "lastUpdated": "2026-12-26T14:17:19.454Z",
   "quotes": [
     {
       "id": "quote_3083_1755663660339",
@@ -1314,6 +1314,11 @@
       "id": "quote_9452_1798281991983",
       "character": "Donquixote Doflamingo",
       "quote": "That’s right! Whatever the tragedy or the blunder is, only the things that actually happened are written in stone!"
+    },
+    {
+      "id": "quote_9454_1798294639454",
+      "character": "Roronoa Zoro",
+      "quote": "Bring on the hardship. It’s preferred in a path of carnage."
     }
   ]
 }
