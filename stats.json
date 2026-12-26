@@ -1,8 +1,8 @@
 {
-  "totalQuotes": 9450,
+  "totalQuotes": 9451,
   "totalAnime": 737,
-  "totalCharacters": 2388,
-  "lastUpdated": "2026-12-26T08:46:11.324Z",
+  "totalCharacters": 2389,
+  "lastUpdated": "2026-12-26T09:46:24.452Z",
   "anime": [
     {
       "name": "Cowboy Bebop",
@@ -4327,8 +4327,8 @@
     {
       "name": "Ore dake Level Up na Ken",
       "anilistId": 151807,
-      "totalQuotes": 6,
-      "totalCharacters": 3
+      "totalQuotes": 7,
+      "totalCharacters": 4
     },
     {
       "name": "Kaijuu 8-gou",

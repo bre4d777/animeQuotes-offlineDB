@@ -1,9 +1,9 @@
 {
   "name": "Ore dake Level Up na Ken",
   "anilistId": 151807,
-  "totalQuotes": 6,
-  "totalCharacters": 3,
-  "lastUpdated": "2026-12-14T18:11:55.771Z",
+  "totalQuotes": 7,
+  "totalCharacters": 4,
+  "lastUpdated": "2026-12-26T09:46:24.430Z",
   "quotes": [
     {
       "id": "quote_9262_1790539405681",
@@ -34,6 +34,11 @@
       "id": "quote_9369_1797271915771",
       "character": "Kang Taeshik",
       "quote": "If you gaze long into an abyss, the abyss also gazes into you."
+    },
+    {
+      "id": "quote_9451_1798278384430",
+      "character": "Beru",
+      "quote": "I shall follow you … for the rest of eternity, master."
     }
   ]
 }
