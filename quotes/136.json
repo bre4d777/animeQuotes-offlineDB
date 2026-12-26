@@ -1,9 +1,9 @@
 {
   "name": "Hunter X Hunter",
   "anilistId": 136,
-  "totalQuotes": 44,
+  "totalQuotes": 45,
   "totalCharacters": 20,
-  "lastUpdated": "2026-12-19T19:55:03.878Z",
+  "lastUpdated": "2026-12-26T08:46:11.303Z",
   "quotes": [
     {
       "id": "quote_887_1755663472986",
@@ -224,6 +224,11 @@
       "id": "quote_9419_1797710103878",
       "character": "Hisoka Morow",
       "quote": "I’ll wait. And when the fruit is ripe, I’ll pluck it."
+    },
+    {
+      "id": "quote_9450_1798274771303",
+      "character": "Ging Freecss",
+      "quote": "You should enjoy the little detours to the fullest. Because that’s where you’ll find the things more important than what you want."
     }
   ]
 }
