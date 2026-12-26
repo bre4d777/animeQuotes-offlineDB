@@ -1,9 +1,9 @@
 {
   "name": "ONE PIECE",
   "anilistId": 21,
-  "totalQuotes": 261,
+  "totalQuotes": 262,
   "totalCharacters": 49,
-  "lastUpdated": "2026-12-25T22:04:15.915Z",
+  "lastUpdated": "2026-12-26T10:46:31.983Z",
   "quotes": [
     {
       "id": "quote_3083_1755663660339",
@@ -1309,6 +1309,11 @@
       "id": "quote_9449_1798236255915",
       "character": "Roronoa Zoro",
       "quote": "It’s true that there are some things that I’d rather not cut… But let me ask you… Have you ever met a beast… That you were sure would never bite?"
+    },
+    {
+      "id": "quote_9452_1798281991983",
+      "character": "Donquixote Doflamingo",
+      "quote": "That’s right! Whatever the tragedy or the blunder is, only the things that actually happened are written in stone!"
     }
   ]
 }
